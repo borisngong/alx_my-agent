@@ -20,6 +20,9 @@ const codeReviewAgent = async (prompt: string) => {
     stopWhen: stepCountIs(10),
   });
 
+  // Example change: Add a log statement
+  console.log("This is a new log for code review demo.");
+
   let reviewText = "";
   for await (const chunk of result.textStream) {
     process.stdout.write(chunk);
