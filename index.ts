@@ -39,7 +39,7 @@ const codeReviewAgent = async (prompt: string) => {
   }
 
   // Write review to markdown file
-  const markdownPath = "code-review.md";
+  const markdownPath = "code_review.md";
   if (typeof writeReviewToMarkdownTool.execute === "function") {
     const markdownResult = await writeReviewToMarkdownTool.execute(
       { review: reviewText, filePath: markdownPath },
